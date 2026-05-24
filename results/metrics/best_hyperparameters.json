@@ -1,0 +1,10 @@
+{
+  "feature_type": "MFCC",
+  "model_type": "2D-CNN",
+  "buffer_size_ms": 16,
+  "overlap_rate": 0.5,
+  "num_filters": 16,
+  "dropout_rate": 0.4,
+  "dense_units": 32,
+  "learning_rate": 0.001
+}
